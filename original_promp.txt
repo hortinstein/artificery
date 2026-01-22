@@ -1,0 +1,5 @@
+using images and card data from scryfall I would like you to build a web page that takes an MTGO or MTG Arena card pool list from a limited event and helps me discover some synergies, you should also pull recent tier      
+  lists from the sets from different places and help identify any of the top performing cards.  initially you should only support "lorwyn eclipsed" expansion - a tier list is here, https://draftsim.com/ECL-pick-order.php    
+  additionally, you should look here:  https://magic.wizards.com/en/news/feature/lorwyn-eclipsed-prerelease-guide metadata about the set and reccomendations should be stored in skills files that can be generated as new      
+  sets come out (be sure to include sources from data discerned here).  Work flow should look like dragging or pasting a deck list in and having several reccomendationms about top cards, type synergies and reccomended       
+  colors. I can use claude API (Opus 4.5) to parse the reccomendations...just let me know where to put the key.  The site should be minimal, visually appealing like: https://www.bindershelf.com/ and responsive.           

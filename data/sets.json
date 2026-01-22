@@ -1,0 +1,16 @@
+{
+  "sets": [
+    {
+      "code": "ecl",
+      "name": "Lorwyn Eclipsed",
+      "fullName": "Lorwyn Eclipsed (ECL)",
+      "releaseDate": "2025-01-17",
+      "skillPath": ".claude/skills/mtg-ecl",
+      "scryfallCode": "ecl",
+      "mechanics": ["vivid", "blight", "changeling", "evoke", "champion"],
+      "tribes": ["Merfolk", "Goblin", "Kithkin", "Elemental", "Elf", "Faerie", "Treefolk", "Giant", "Shapeshifter"]
+    }
+  ],
+  "defaultSet": "ecl",
+  "version": "1.0.0"
+}
